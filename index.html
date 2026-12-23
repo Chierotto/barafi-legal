@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BaraFi — Central Legal e Privacidade</title>
+  <meta name="description" content="Política de Privacidade, Termos de Uso e instruções de exclusão de conta do aplicativo BaraFi." />
+  <style>
+    :root {
+      --navy: #101D3B;
+      --navy-light: #182A52;
+      --emerald: #11AC68;
+      --mint: #22D38A;
+      --text: #E2E8F0;
+      --muted: #94A3B8;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0B152C 0%, var(--navy) 45%, #0D1833 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      object-fit: cover;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .brand {
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+    .brand span { color: var(--mint); }
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .hero {
+      background: var(--navy-light);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      color: #FFFFFF;
+    }
+    .hero p { margin: 0; color: var(--muted); font-size: 15px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      background: rgba(24, 42, 82, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      color: #FFFFFF;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--mint);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: var(--mint);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .badge-red { background: #FCA5A5; color: #7F1D1D; }
+    .card h2 { margin: 0 0 6px; font-size: 17px; }
+    .card p { margin: 0; font-size: 13px; color: var(--muted); }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a { color: var(--mint); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="./logo-mark.png" alt="Logo BaraFi" class="logo" />
+      <div>
+        <div class="brand">Bara<span>Fi</span></div>
+        <div class="subtitle">Finanças pessoais gamificadas · Vetor Doze · com.barafi.app</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Central Legal e Privacidade</h1>
+      <p>Documentos oficiais de transparência, proteção de dados (LGPD) e controle da sua conta no aplicativo BaraFi, desenvolvido por Vetor Doze.</p>
+    </section>
+
+    <div class="grid">
+      <a class="card" href="./privacidade.html">
+        <span class="badge">LGPD</span>
+        <h2>Política de Privacidade</h2>
+        <p>Quais dados são coletados, como são protegidos, serviços de terceiros e seus direitos.</p>
+      </a>
+
+      <a class="card" href="./excluir-conta.html">
+        <span class="badge badge-red">Exclusão</span>
+        <h2>Excluir Conta e Dados</h2>
+        <p>Passo a passo para apagar permanentemente sua conta e dados do app e da nuvem.</p>
+      </a>
+
+      <a class="card" href="./termos.html">
+        <span class="badge">Termos</span>
+        <h2>Termos de Uso</h2>
+        <p>Regras de uso do aplicativo, planos Gratuito e BaraFi PRO e responsabilidades.</p>
+      </a>
+    </div>
+
+    <footer>
+      Dúvidas ou solicitações de dados: <a href="mailto:vetordoze@gmail.com">vetordoze@gmail.com</a><br />
+      © 2026 BaraFi · Vetor Doze. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>
